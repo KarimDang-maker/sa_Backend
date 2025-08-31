@@ -1,0 +1,35 @@
+## Use root/example as user/password credentials
+#
+#services:
+#
+#  db:
+#    image: mariadb:10.8
+#    restart: always
+#    environment:
+#      MARIADB_ROOT_PASSWORD: 03012002
+#    ports:
+#      - 3307:3306
+#
+#  adminer:
+#    image: adminer
+#    restart: always
+#    ports:
+#      - 8081:8080
+#
+
+
+services:
+  db:
+    image: mariadb:10.8
+    restart: always
+    environment:
+      MARIADB_ROOT_PASSWORD: "03012002"
+#      MARIADB_DATABASE: sa_bd
+    ports:
+      - "3307:3306"
+
+  adminer:
+    image: adminer
+    restart: always
+    ports:
+      - "8081:8080"
